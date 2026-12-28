@@ -1,0 +1,6 @@
+torch
+pandas
+numpy
+pandas-datareader
+scikit-learn
+matplotlib
